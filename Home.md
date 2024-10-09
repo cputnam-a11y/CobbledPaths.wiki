@@ -1,2 +1,2 @@
 Welcome to the CobbledPaths wiki!
-![Creating a Cobbled Path](https://imgur.com/a/CrYSako)
+![Creating a Cobbled Path](https://i.imgur.com/PdVhi4u.mp4)
